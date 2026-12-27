@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shabnam skincare: build your morning and night routine</title>
+<meta name="claude:search" content="Shabnam, a concept skincare store by Zyvenor Digital. A 3D serum bottle opens as you scroll. Choose a skin type and concern to get a morning and night routine, filter 24 sample products, add them to a bag and prepare a WhatsApp order with cash on delivery. Bright fruit colours. Online beauty shop demo.">
+<meta name="description" content="Choose your skin type and get a morning and night routine. 24 fruit-coloured skincare products with cash on delivery.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://zyvenordigital.github.io/shabnam-skincare/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zyvenordigital.github.io/shabnam-skincare/">
+<meta property="og:title" content="Shabnam, skincare picked fresh for you">
+<meta property="og:description" content="Choose your skin type and get your morning and night routine. A concept store by Zyvenor Digital.">
+<meta property="og:image" content="https://zyvenordigital.github.io/shabnam-skincare/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#D6EE3A">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><a class="logo" href="#top">Shabnam</a><nav aria-label="Main"><a href="#routine">Build a routine</a><a href="#shop">Shop</a><a href="#delivery">Delivery</a></nav><button type="button" class="bagbtn" data-open="bag">Bag <b id="count">0</b></button></header>
+<main id="main">
+<div id="top"></div>
+<section class="story" id="story" aria-label="Meet Shabnam"><div class="stick"><img class="poster" src="img/malta-serum.webp" width="600" height="720" alt=""><canvas id="c" aria-hidden="true"></canvas>
+<div class="panel on"><h1>Skincare, picked fresh for you</h1><p>Tell us your skin type. We’ll put together your morning and night.</p><div class="row"><a class="btn" href="#routine">Build my routine</a><a class="btn line" href="#shop">Shop all 24</a></div></div>
+<div class="panel"><h2>Malta, by the drop</h2><p>Malta is our sweet winter orange. This serum has 10% vitamin C, for mornings when your skin looks tired.</p><div class="row"><button type="button" class="btn" data-view="malta-serum">See the serum</button></div></div>
+<div class="panel"><h2>Four steps, and you’re done</h2><p>Cleanse, treat, moisturise. In the morning, finish with sunscreen.</p><div class="row"><a class="btn" href="#routine">Find my four</a></div></div>
+</div></section>
+<section class="routine" id="routine" aria-labelledby="r-t"><div class="ask"><h2 id="r-t">What does your skin need?</h2>
+<fieldset><legend>My skin is</legend><div class="opts" id="o-skin"></div></fieldset><fieldset><legend>I’d like help with</legend><div class="opts" id="o-concern"></div></fieldset><p class="small">Testing something new? Try a little on your inner arm first. For a skin condition, ask a doctor before you change products.</p></div>
+<div class="answer" aria-live="polite"><div class="tabs" role="group" aria-label="Time of day"><button type="button" data-time="am" aria-pressed="true">Morning</button><button type="button" data-time="pm" aria-pressed="false">Night</button></div><ol id="steps"></ol><div class="care" id="r-care"></div><div class="sum"><p><strong id="r-total"></strong><span id="r-note"></span></p><button type="button" class="btn" id="r-add">Add full routine</button></div></div></section>
+<section class="shop" id="shop" aria-labelledby="s-t"><div class="head"><h2 id="s-t" tabindex="-1">Shop all 24</h2><label class="find"><span>Search</span><input id="q" type="search" autocomplete="off" placeholder="Try vitamin C or sunscreen"></label></div>
+<div class="filters"><div class="types" id="f-type" role="group" aria-label="Product type"></div><div class="selects"><label>Skin<select id="f-skin"></select></label><label>Concern<select id="f-concern"></select></label><label>Sort<select id="f-sort"><option value="">Our order</option><option value="low">Lowest price</option><option value="high">Highest price</option></select></label></div></div>
+<p id="shown" role="status"></p><ul id="grid"></ul><button type="button" class="btn dark" id="more">Show all 24</button><div id="none" hidden><p>Nothing matches all of those.</p><button type="button" class="btn dark" id="clear">Clear the filters</button></div></section>
+<section class="fruit" aria-labelledby="f-t"><h2 id="f-t">Eight fruits, easy to spot</h2><p>Every colour is a family. Tap one to see what’s in it.</p><div id="fruits"></div></section>
+<section class="pairing" id="together" aria-labelledby="p-t"><div><h2 id="p-t">Can I use these together?</h2><p>Some strong ingredients need their own night. Pick two and check.</p><label>First product<select id="p-a"></select></label><label>Second product<select id="p-b"></select></label></div><div class="verdict" id="verdict" aria-live="polite"></div></section>
+<section class="deliver" id="delivery" aria-labelledby="d-t"><h2 id="d-t">Pay when it reaches you</h2><dl><div><dt>Cash on Delivery</dt><dd>Anywhere in Pakistan. You pay the rider.</dd></div><div><dt>Delivery is Rs 200</dt><dd>Free when your order is Rs 3,500 or more. It takes 3 to 5 working days.</dd></div><div><dt>Changed your mind?</dt><dd>Send back unopened products within 7 days.</dd></div><div><dt>Order on WhatsApp</dt><dd>Your bag becomes a ready-written message.</dd></div></dl></section>
+</main>
+<footer><p class="big" aria-hidden="true">Shabnam</p><div><p>Shabnam is Urdu for dew.</p><p>A concept store designed and built by Zyvenor Digital. The products, formulas and prices are samples, and no real orders are taken.</p></div></footer>
+<dialog class="view" id="view" aria-labelledby="v-t"><button type="button" class="x" data-close aria-label="Close">Close</button><div class="pic" id="v-pic"></div><div class="info"><h2 id="v-t" tabindex="-1"></h2><p class="price" id="v-price"></p><p id="v-about"></p><dl id="v-facts"></dl><button type="button" class="btn dark" id="v-add">Add to bag</button><div id="v-pair"></div></div></dialog>
+<dialog class="side" id="bag" aria-labelledby="b-t"><button type="button" class="x" data-close>Close</button><h2 id="b-t" tabindex="-1">Your bag</h2>
+<div data-step="empty"><p>Nothing here yet.</p><a class="btn dark" href="#routine" data-close>Build a routine</a></div>
+<div data-step="bag"><p id="nudge"></p><ul id="lines"></ul><dl class="tot"><div><dt>Delivery</dt><dd id="ship"></dd></div><div><dt>Total</dt><dd id="total"></dd></div></dl><button type="button" class="btn dark" data-go="form">Order with cash on delivery</button></div>
+<form data-step="form" id="order" novalidate><div class="f"><label for="o-name">Your name</label><input id="o-name" name="name" autocomplete="name" maxlength="80" aria-describedby="e-name"><p id="e-name"></p></div><div class="f"><label for="o-phone">Mobile number</label><input id="o-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="03001234567" aria-describedby="e-phone"><p id="e-phone"></p></div><div class="f"><label for="o-city">City</label><input id="o-city" name="city" autocomplete="address-level2" maxlength="60" aria-describedby="e-city"><p id="e-city"></p></div><div class="f"><label for="o-address">Full address</label><input id="o-address" name="address" autocomplete="street-address" maxlength="300" aria-describedby="e-address"><p id="e-address"></p></div><button class="btn dark">Write my order</button><button type="button" class="link" data-go="bag">Back to bag</button><p class="small">This is a sample store. What you type stays on this page.</p></form>
+<div data-step="ready"><pre id="msg" tabindex="-1"></pre><button type="button" class="btn dark" id="copy">Copy the message</button><button type="button" class="link" data-go="form">Change my details</button><p class="small">In a live store this button opens the shop’s WhatsApp with the message filled in. This sample sends nothing.</p></div></dialog>
+<p class="toast" id="toast" role="status"></p>
+<script type="module" src="app.js"></script>
+<script type="module" src="hero.js"></script>
+</body>
+</html>

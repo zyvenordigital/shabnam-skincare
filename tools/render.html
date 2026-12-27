@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Gabarito;font-weight:400 900;src:url(../fonts/gabarito-latin-wght-normal.woff2)}body{margin:0}</style><script type="module">
+import {T,make,studio,slice} from '../pack.js';import {PRODUCTS} from '../products.js';
+await Promise.all([500,700,800].map(w=>document.fonts.load(w+' 80px Gabarito')));
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(1200,1440);r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=1.05;document.body.append(r.domElement);
+const s=new T.Scene();s.environment=studio(r);const l=new T.DirectionalLight('#fff',2.1);l.position.set(-3,5,5);s.add(l);s.add(new T.HemisphereLight('#fff','#cfd8c8',.9));const c=new T.PerspectiveCamera(20,1200/1440,.1,50);
+window.shoot=id=>{const p=PRODUCTS.find(x=>x.id===id),g=make(p);g.rotation.y=p.shape==='pump'?-.18:-.12;s.add(g);const h=g.userData.h,fit=p.shape==='jar'?2.05:2.45;c.position.set(0,h/2+.45,fit/2/Math.tan(10*Math.PI/180)*1.12);c.lookAt(0,h/2,0);r.render(s,c);const u=r.domElement.toDataURL('image/png');s.remove(g);return u};window.ids=PRODUCTS.map(p=>p.id);window.ready=1;
+</script>

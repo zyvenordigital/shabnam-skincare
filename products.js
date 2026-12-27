@@ -1,0 +1,38 @@
+// The sample catalogue. Names, prices and formulas are invented for this concept store.
+export const FRUIT = {
+  malta: ['Malta', 'orange', '#FF7A14', '#FFE3C4'], kheera: ['Kheera', 'cucumber', '#6CBF3F', '#DDF3CC'], anaar: ['Anaar', 'pomegranate', '#D4173F', '#FFD3DA'], tarbooz: ['Tarbooz', 'watermelon', '#FF4A5E', '#FFD9DB'],
+  aam: ['Aam', 'mango', '#FFB400', '#FFEDB8'], jamun: ['Jamun', 'java plum', '#6B2A93', '#E8D6F3'], nariyal: ['Nariyal', 'coconut', '#F2E6CF', '#E4F0EA'], nimbu: ['Nimbu', 'lemon', '#C7DD1F', '#F2F8C4'],
+};
+export const SKIN = { oily: 'Oily', dry: 'Dry', combination: 'Combination', sensitive: 'Sensitive' };
+export const CONCERN = { basics: 'Just the basics', spots: 'Spots', dull: 'Dull skin', dry: 'Dryness', marks: 'Dark marks' };
+export const TYPE = { cleanser: 'Cleansers', toner: 'Toners and mists', serum: 'Serums', moisturiser: 'Moisturisers', sunscreen: 'Sunscreens', mask: 'Masks' };
+export const DELIVERY = { charge: 200, freeFrom: 3500 };
+const all = ['oily', 'dry', 'combination', 'sensitive'];
+// strong: not offered to sensitive skin. time: am, pm or both.
+const p = (id, fruit, what, type, shape, price, size, skin, concern, time, key, about, use, strong = false, care = '') => ({ id, fruit, what, name: `${FRUIT[fruit][0]} ${what}`, type, shape, price, size, skin, concern, time, key, about, use, strong, care });
+export const PRODUCTS = [
+  p('malta-serum', 'malta', 'Vitamin C Serum', 'serum', 'dropper', 2450, '30 ml', ['oily', 'combination', 'dry'], ['dull', 'marks'], 'am', '10% vitamin C, ferulic acid', 'A light orange serum for skin that looks tired.', 'Two or three drops on dry skin, before moisturiser.', true, 'Can tingle at first. Start with every other morning.'),
+  p('kheera-gel', 'kheera', 'Gel Cleanser', 'cleanser', 'pump', 1150, '150 ml', ['oily', 'combination'], ['basics', 'spots'], 'both', 'Cucumber water, zinc', 'A clear gel that rinses off without a film.', 'One pump on wet skin. Massage, then rinse.'),
+  p('tarbooz-cream', 'tarbooz', 'Water Cream', 'moisturiser', 'jar', 1650, '50 ml', ['oily', 'combination'], ['basics', 'dull', 'spots'], 'both', 'Hyaluronic acid, watermelon extract', 'A bouncy gel cream that sinks in fast.', 'A small scoop over face and neck.'),
+  p('aam-sun', 'aam', 'Daily Sunscreen SPF 50', 'sunscreen', 'tube', 1850, '50 ml', ['dry', 'combination'], ['basics', 'dry', 'dull', 'marks'], 'am', 'SPF 50, vitamin E', 'A soft cream sunscreen with a light glow.', 'Two finger lengths as the last morning step. Repeat every two hours in the sun.'),
+  p('anaar-serum', 'anaar', 'Night Retinol Serum', 'serum', 'dropper', 2650, '30 ml', ['oily', 'combination', 'dry'], ['marks', 'dull'], 'pm', '0.2% retinol, pomegranate oil', 'A night serum for uneven texture.', 'Three drops on dry skin, two nights a week to begin.', true, 'Not for use in pregnancy. Always wear sunscreen the next day.'),
+  p('jamun-serum', 'jamun', 'Niacinamide Serum', 'serum', 'dropper', 1950, '30 ml', all, ['spots', 'marks', 'basics'], 'both', '5% niacinamide, zinc', 'A calm all-rounder that sits well under anything.', 'Three drops, morning or night.'),
+  p('nariyal-cleanser', 'nariyal', 'Cream Cleanser', 'cleanser', 'tube', 1250, '100 ml', ['dry', 'sensitive'], ['dry', 'basics', 'dull', 'marks'], 'both', 'Coconut milk, glycerin', 'A creamy wash that leaves skin soft, not tight.', 'Massage on damp skin, then rinse.'),
+  p('nimbu-toner', 'nimbu', 'Salicylic Toner', 'toner', 'spray', 1450, '120 ml', ['oily', 'combination'], ['spots'], 'pm', '1% salicylic acid', 'A clear toner for oily areas.', 'Two sprays on a cotton pad, three nights a week.', true, 'Skip it on nights you use retinol.'),
+  p('kheera-mist', 'kheera', 'Cooling Mist', 'toner', 'spray', 950, '120 ml', all, ['basics', 'dry'], 'both', 'Cucumber water, aloe', 'A fine mist for hot afternoons.', 'Close your eyes and spray from an arm’s length.'),
+  p('nariyal-cream', 'nariyal', 'Barrier Cream', 'moisturiser', 'jar', 1950, '50 ml', ['dry', 'sensitive'], ['dry', 'basics', 'spots', 'marks'], 'both', 'Ceramides, coconut oil', 'A rich cream with no added fragrance.', 'Press a small scoop into damp skin.'),
+  p('tarbooz-serum', 'tarbooz', 'Hydration Serum', 'serum', 'dropper', 1850, '30 ml', all, ['dry', 'basics', 'dull'], 'both', '2% hyaluronic acid, panthenol', 'Water-light drops for skin that feels tight.', 'Three drops on damp skin, then moisturiser.'),
+  p('kheera-sun', 'kheera', 'Gel Sunscreen SPF 50', 'sunscreen', 'tube', 1750, '50 ml', ['oily', 'combination'], ['basics', 'spots', 'dull', 'marks'], 'am', 'SPF 50, cucumber water', 'A clear gel with no white cast.', 'Two finger lengths as the last morning step. Repeat every two hours in the sun.'),
+  p('nariyal-sun', 'nariyal', 'Mineral Sunscreen SPF 40', 'sunscreen', 'tube', 1950, '50 ml', ['sensitive'], ['basics', 'dry', 'spots', 'dull', 'marks'], 'am', 'Zinc oxide, no fragrance', 'A mineral cream for skin that reacts easily.', 'Two finger lengths as the last morning step. Repeat every two hours in the sun.'),
+  p('malta-cleanser', 'malta', 'Foaming Cleanser', 'cleanser', 'pump', 1250, '150 ml', ['combination', 'oily'], ['dull', 'marks'], 'both', 'Orange water, mild cleansers', 'A soft foam with a fresh orange scent.', 'One pump on wet skin. Massage, then rinse.'),
+  p('anaar-cream', 'anaar', 'Night Cream', 'moisturiser', 'jar', 2150, '50 ml', ['dry', 'combination'], ['marks', 'dull', 'dry'], 'pm', 'Peptides, pomegranate oil', 'A thicker cream for the last step at night.', 'A small scoop over face and neck.'),
+  p('aam-lotion', 'aam', 'Light Lotion', 'moisturiser', 'pump', 1450, '100 ml', ['combination', 'dry'], ['basics', 'dull'], 'both', 'Mango butter, glycerin', 'An everyday lotion that suits most skin.', 'One pump for face and neck.'),
+  p('nimbu-cleanser', 'nimbu', 'Clear Skin Wash', 'cleanser', 'pump', 1350, '150 ml', ['oily'], ['spots'], 'both', '0.5% salicylic acid, tea tree', 'A gel wash for skin that gets spots.', 'Once a day to begin. Rinse well.', true, 'Can dry the skin. Use less often if it feels tight.'),
+  p('jamun-mask', 'jamun', 'Clay Mask', 'mask', 'jar', 1550, '75 ml', ['oily', 'combination'], ['spots'], 'pm', 'Kaolin clay, jamun extract', 'A purple clay for once a week.', 'Leave for ten minutes, then rinse.'),
+  p('aam-mask', 'aam', 'Sleep Mask', 'mask', 'jar', 1750, '75 ml', ['dry', 'combination'], ['dry', 'dull'], 'pm', 'Mango butter, honey', 'A soft overnight mask for dry weeks.', 'A thin layer as the last step, once a week.'),
+  p('anaar-toner', 'anaar', 'Rose Water Toner', 'toner', 'spray', 1050, '120 ml', all, ['dull', 'basics'], 'both', 'Rose water, pomegranate extract', 'A light toner with no alcohol.', 'Spray on after cleansing.'),
+  p('nimbu-serum', 'nimbu', 'Spot Serum', 'serum', 'dropper', 1650, '15 ml', ['oily', 'combination'], ['spots'], 'pm', '2% salicylic acid', 'A small bottle for small spots.', 'One drop on the spot only, at night.', true, 'Do not use with retinol on the same night.'),
+  p('nariyal-serum', 'nariyal', 'Calm Serum', 'serum', 'dropper', 1850, '30 ml', ['sensitive', 'dry'], ['basics', 'dry', 'dull', 'marks'], 'both', 'Centella, panthenol', 'A milky serum for days when skin feels unhappy.', 'Three drops before moisturiser.'),
+  p('tarbooz-lip', 'tarbooz', 'Lip Sleeping Balm', 'mask', 'jar', 850, '15 ml', all, ['dry'], 'pm', 'Shea butter, watermelon seed oil', 'A glossy pink balm for the night.', 'A thick layer before bed.'),
+  p('jamun-cream', 'jamun', 'Balance Gel Cream', 'moisturiser', 'pump', 1650, '80 ml', ['oily', 'combination'], ['spots', 'marks'], 'both', 'Niacinamide, aloe', 'A light gel cream that dries matte.', 'One pump over face and neck.'),
+];
