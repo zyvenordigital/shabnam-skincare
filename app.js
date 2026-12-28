@@ -2,7 +2,7 @@
 import { PRODUCTS, FRUIT, SKIN, CONCERN, TYPE, DELIVERY } from './products.js';
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)], get = (id) => PRODUCTS.find((p) => p.id === id);
 const rs = (n) => 'Rs\u00a0' + n.toLocaleString('en-US'), esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const pic = (p, lazy = true) => `<img src="img/${p.id}.webp" width="600" height="720" alt=""${lazy ? ' loading="lazy"' : ''}>`, tint = (p) => `--t:${FRUIT[p.fruit][3]}`;
+const pic = (p, lazy = true) => `<img src="img/${p.id}.webp" width="720" height="864" alt=""${lazy ? ' loading="lazy"' : ''}>`, tint = (p) => `--t:${FRUIT[p.fruit][3]}`;
 let tt = 0; const toast = (t) => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => e.classList.remove('on'), 2600); };
 const nav = $('.nav'), solid = () => nav.classList.toggle('solid', scrollY > $('#story').offsetHeight - innerHeight * .5); addEventListener('scroll', solid, { passive: true }); solid();
 
@@ -27,7 +27,8 @@ const list = () => { const w = $('#q').value.toLowerCase().split(/\s+/).filter(B
   $('#shown').textContent = `${short ? 'Showing 12 of 24' : r.length} ${r.length === 1 ? 'product' : 'products'}${F.fruit ? ' in ' + FRUIT[F.fruit][0] : ''}`; $('#none').hidden = r.length > 0; $$('[data-type]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.type === F.type)); };
 $('#f-type').addEventListener('click', (e) => { const b = e.target.closest('[data-type]'); if (b) { F.type = b.dataset.type; F.fruit = ''; list(); } }); for (const k of ['skin', 'concern']) $('#f-' + k).addEventListener('change', (e) => { F[k] = e.target.value; list(); }); $('#f-sort').addEventListener('change', list); $('#q').addEventListener('input', list);
 const clear = () => { for (const k in F) F[k] = ''; $('#q').value = ''; $('#f-skin').value = ''; $('#f-concern').value = ''; }; $('#more').addEventListener('click', () => { every = true; list(); $$('#grid .shot')[12].focus(); }); $('#clear').addEventListener('click', () => { clear(); list(); $('#s-t').focus(); }); list();
-$('#fruits').innerHTML = Object.entries(FRUIT).map(([k, [n, en, c]]) => `<button type="button" data-fruit="${k}" style="--c:${k === 'tarbooz' ? '#FF7F8B' : k === 'malta' ? '#FF8E38' : k === 'nimbu' ? '#DDEB6A' : k === 'nariyal' ? '#CFE3D8' : k === 'kheera' ? '#A6DB84' : k === 'aam' ? '#FFCB4A' : k === 'anaar' ? '#FF9DAE' : '#C9A4E3'};--i:#12352A"><span><strong>${n}</strong><small>${en}</small></span><img src="img/${{ malta: 'malta-serum', kheera: 'kheera-gel', anaar: 'anaar-serum', tarbooz: 'tarbooz-serum', aam: 'aam-lotion', jamun: 'jamun-serum', nariyal: 'nariyal-serum', nimbu: 'nimbu-toner' }[k]}.webp" width="600" height="720" alt="" loading="lazy"><i>${PRODUCTS.filter((p) => p.fruit === k).length} products</i></button>`).join('');
+const FACE = { malta: 'malta-serum', kheera: 'kheera-gel', anaar: 'anaar-serum', tarbooz: 'tarbooz-cream', aam: 'aam-mask', jamun: 'jamun-serum', nariyal: 'nariyal-cream', nimbu: 'nimbu-toner' };
+$('#fruits').innerHTML = Object.entries(FRUIT).map(([k, [n, en]]) => `<button type="button" data-fruit="${k}">${pic(get(FACE[k]))}<strong>${n}</strong><span>${en}, ${PRODUCTS.filter((p) => p.fruit === k).length} products</span></button>`).join('');
 $('#fruits').addEventListener('click', (e) => { const b = e.target.closest('[data-fruit]'); if (!b) return; clear(); F.fruit = b.dataset.fruit; list(); $('#shop').scrollIntoView(); $('#s-t').focus({ preventScroll: true }); });
 
 /* Two products at once */

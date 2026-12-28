@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Shabnam skincare: build your morning and night routine</title>
-<meta name="claude:search" content="Shabnam, a concept skincare store by Zyvenor Digital. A 3D serum bottle opens as you scroll. Choose a skin type and concern to get a morning and night routine, filter 24 sample products, add them to a bag and prepare a WhatsApp order with cash on delivery. Bright fruit colours. Online beauty shop demo.">
+<meta name="claude:search" content="Shabnam, a concept skincare store by Zyvenor Digital. A photographed serum bottle opens as you scroll. Choose a skin type and concern to get a morning and night routine, filter 24 sample products, add them to a bag and prepare a WhatsApp order with cash on delivery. Warm natural light and fruit colours. Online beauty shop demo.">
 <meta name="description" content="Choose your skin type and get a morning and night routine. 24 fruit-coloured skincare products with cash on delivery.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://zyvenordigital.github.io/shabnam-skincare/">
@@ -16,9 +16,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#D6EE3A">
+<meta name="theme-color" content="#D9A17C">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tenor-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -26,7 +26,7 @@
 <header class="nav"><a class="logo" href="#top">Shabnam</a><nav aria-label="Main"><a href="#routine">Build a routine</a><a href="#shop">Shop</a><a href="#delivery">Delivery</a></nav><button type="button" class="bagbtn" data-open="bag">Bag <b id="count">0</b></button></header>
 <main id="main">
 <div id="top"></div>
-<section class="story" id="story" aria-label="Meet Shabnam"><div class="stick"><img class="poster" src="img/malta-serum.webp" width="600" height="720" alt=""><canvas id="c" aria-hidden="true"></canvas>
+<section class="story" id="story" aria-label="Meet Shabnam"><div class="stick"><picture><source media="(max-aspect-ratio:1/1)" srcset="img/hero-P.webp"><img class="poster" src="img/hero-L.webp" width="1600" height="900" alt="Shabnam Malta vitamin C serum on a stone block with two oranges in the sun" fetchpriority="high"></picture><canvas id="c" aria-hidden="true"></canvas>
 <div class="panel on"><h1>Skincare, picked fresh for you</h1><p>Tell us your skin type. We’ll put together your morning and night.</p><div class="row"><a class="btn" href="#routine">Build my routine</a><a class="btn line" href="#shop">Shop all 24</a></div></div>
 <div class="panel"><h2>Malta, by the drop</h2><p>Malta is our sweet winter orange. This serum has 10% vitamin C, for mornings when your skin looks tired.</p><div class="row"><button type="button" class="btn" data-view="malta-serum">See the serum</button></div></div>
 <div class="panel"><h2>Four steps, and you’re done</h2><p>Cleanse, treat, moisturise. In the morning, finish with sunscreen.</p><div class="row"><a class="btn" href="#routine">Find my four</a></div></div>
@@ -37,7 +37,7 @@
 <section class="shop" id="shop" aria-labelledby="s-t"><div class="head"><h2 id="s-t" tabindex="-1">Shop all 24</h2><label class="find"><span>Search</span><input id="q" type="search" autocomplete="off" placeholder="Try vitamin C or sunscreen"></label></div>
 <div class="filters"><div class="types" id="f-type" role="group" aria-label="Product type"></div><div class="selects"><label>Skin<select id="f-skin"></select></label><label>Concern<select id="f-concern"></select></label><label>Sort<select id="f-sort"><option value="">Our order</option><option value="low">Lowest price</option><option value="high">Highest price</option></select></label></div></div>
 <p id="shown" role="status"></p><ul id="grid"></ul><button type="button" class="btn dark" id="more">Show all 24</button><div id="none" hidden><p>Nothing matches all of those.</p><button type="button" class="btn dark" id="clear">Clear the filters</button></div></section>
-<section class="fruit" aria-labelledby="f-t"><h2 id="f-t">Eight fruits, easy to spot</h2><p>Every colour is a family. Tap one to see what’s in it.</p><div id="fruits"></div></section>
+<section class="fruit" aria-labelledby="f-t"><h2 id="f-t">Eight fruit families</h2><p>Each one has its own colour. Tap a fruit to see its products.</p><div id="fruits"></div></section>
 <section class="pairing" id="together" aria-labelledby="p-t"><div><h2 id="p-t">Can I use these together?</h2><p>Some strong ingredients need their own night. Pick two and check.</p><label>First product<select id="p-a"></select></label><label>Second product<select id="p-b"></select></label></div><div class="verdict" id="verdict" aria-live="polite"></div></section>
 <section class="deliver" id="delivery" aria-labelledby="d-t"><h2 id="d-t">Pay when it reaches you</h2><dl><div><dt>Cash on Delivery</dt><dd>Anywhere in Pakistan. You pay the rider.</dd></div><div><dt>Delivery is Rs 200</dt><dd>Free when your order is Rs 3,500 or more. It takes 3 to 5 working days.</dd></div><div><dt>Changed your mind?</dt><dd>Send back unopened products within 7 days.</dd></div><div><dt>Order on WhatsApp</dt><dd>Your bag becomes a ready-written message.</dd></div></dl></section>
 </main>

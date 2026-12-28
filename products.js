@@ -1,7 +1,7 @@
 // The sample catalogue. Names, prices and formulas are invented for this concept store.
 export const FRUIT = {
-  malta: ['Malta', 'orange', '#FF7A14', '#FFE3C4'], kheera: ['Kheera', 'cucumber', '#6CBF3F', '#DDF3CC'], anaar: ['Anaar', 'pomegranate', '#D4173F', '#FFD3DA'], tarbooz: ['Tarbooz', 'watermelon', '#FF4A5E', '#FFD9DB'],
-  aam: ['Aam', 'mango', '#FFB400', '#FFEDB8'], jamun: ['Jamun', 'java plum', '#6B2A93', '#E8D6F3'], nariyal: ['Nariyal', 'coconut', '#F2E6CF', '#E4F0EA'], nimbu: ['Nimbu', 'lemon', '#C7DD1F', '#F2F8C4'],
+  malta: ['Malta', 'orange', '#FF7A14', '#D9A17C'], kheera: ['Kheera', 'cucumber', '#6CBF3F', '#A7B58E'], anaar: ['Anaar', 'pomegranate', '#D4173F', '#C98A84'], tarbooz: ['Tarbooz', 'watermelon', '#FF4A5E', '#E0A79E'],
+  aam: ['Aam', 'mango', '#FFB400', '#DDB06A'], jamun: ['Jamun', 'java plum', '#6B2A93', '#A093AB'], nariyal: ['Nariyal', 'coconut', '#F2E6CF', '#CFC4B2'], nimbu: ['Nimbu', 'lemon', '#C7DD1F', '#C3C183'],
 };
 export const SKIN = { oily: 'Oily', dry: 'Dry', combination: 'Combination', sensitive: 'Sensitive' };
 export const CONCERN = { basics: 'Just the basics', spots: 'Spots', dull: 'Dull skin', dry: 'Dryness', marks: 'Dark marks' };
